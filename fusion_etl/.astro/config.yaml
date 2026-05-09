@@ -1,0 +1,8 @@
+airflow:
+    expose_port: "true"
+api-server:
+    port: "8077"
+postgres:
+    port: "5435"
+project:
+    name: fusion-etl

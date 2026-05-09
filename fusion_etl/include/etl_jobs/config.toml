@@ -1,0 +1,28 @@
+[database]
+url = "postgresql+psycopg2://postgres:admin@172.20.137.129:5432/postgres"
+default_limit = -1  #-1 for all the data
+
+[trino]
+table_name = "individual_transactions"
+load_table_size = 1000000
+
+[data_cleaning]
+input_table_name = "test_transactions"
+output_table_name = "cleaned_transactions"
+
+
+[identity_resolution]
+output_table_name = "identity_resolved_transactions"
+person_entity_table_name = "person_entity_table"
+account_entity_table_name = "account_entity_table"
+
+
+
+[user_profiles]
+input_table_name_1 = "identity_resolved_transactions"
+input_table_name_2 = "person_entity_table"
+input_table_name_3 = "account_entity_table"
+output_table_name = "user_profiles_v2"
+
+
+
